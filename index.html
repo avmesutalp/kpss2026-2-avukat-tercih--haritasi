@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
 <title>Avukat kadroları haritası</title>
 <meta name="claude:search" content="KPSS-2026/2 avukat kadroları için Türkiye il haritası ve tercih listesi hazırlayıcı. Bir ile dokununca o ildeki kurumların kadroları açılır pencerede ÖSYM kodu, istihdam şekli, derece, adet ve nitelik kodu açıklamalarıyla listelenir; Seç düğmesiyle kadrolar sırayla 30'luk tercih listesine eklenir. İller istihdam şekline göre renklendirilir.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#e9eaec;--card:#fff;--ink:#111214;--mute:#5b5f66;--line:#cfd2d6;--zero:#d6d8dc;--rowbg:#f3f4f5;--accText:#c23c00;--acc:#ff4f00;--S:#2e9e4f;--M:#2f6fde;--K:#ffe500;--H:#ff7a1a;--B:#7cc7f2;--ok:#1f7a3a}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141517;--card:#1d1f22;--ink:#eceef0;--mute:#9aa0a8;--line:#30333a;--zero:#2a2c30;--rowbg:#25272b;--accText:#ff7a3d;--ok:#5fd17f}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#141517;--card:#1d1f22;--ink:#eceef0;--mute:#9aa0a8;--line:#30333a;--zero:#2a2c30;--rowbg:#25272b;--accText:#ff7a3d;--ok:#5fd17f}
+:root,:root[data-theme]{color-scheme:only light;--bg:#ffffff;--card:#ffffff;--ink:#111214;--mute:#5b5f66;--line:#d4d7db;--zero:#d6d8dc;--rowbg:#f3f4f5;--accText:#c23c00;--acc:#ff4f00;--S:#2e9e4f;--M:#2f6fde;--K:#ffe500;--H:#ff7a1a;--B:#7cc7f2;--ok:#1f7a3a}
+html,body{background:#fff!important;color:#111214}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{margin:0;font-weight:600;line-height:1.15}
@@ -50,7 +51,7 @@ header h1{font-size:clamp(28px,4.4vw,46px);letter-spacing:-.02em;line-height:1.0
 <style>
 main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;align-items:start;padding-bottom:20px}
 @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
-.map{position:relative;background:var(--card);border-radius:12px;padding:12px}
+.map{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
 svg{display:block;width:100%;height:auto}
 .p{fill:var(--zero);stroke:var(--card);stroke-width:.8;cursor:pointer;transition:fill .15s}
 .p:hover{filter:brightness(.93)}
@@ -75,7 +76,7 @@ svg{display:block;width:100%;height:auto}
   </section>
 
 <style>
-#tercih{background:var(--card);border-radius:12px;padding:16px;scroll-margin-top:12px}
+#tercih{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;scroll-margin-top:12px}
 @media(min-width:901px){#tercih{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}}
 #tercih h2{font-size:24px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 #tercih h2 small{font-size:15px;color:var(--mute);font-weight:500}
@@ -139,7 +140,7 @@ textarea.copy{width:100%;min-height:120px;margin-top:10px;font:13px/1.4 ui-monos
 .sec:disabled{opacity:.45;cursor:not-allowed}
 html:not(.js) .sec{display:none}
 .all{padding-block:0 30px}
-.all details{background:var(--card);border-radius:10px;margin-bottom:8px}
+.all details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
 .all summary{cursor:pointer;padding:12px 16px;min-height:44px;font-weight:600}
 .all summary b{color:var(--accText);font-weight:600;margin-left:6px}
 .all .in{padding:0 16px 10px}
@@ -151,7 +152,7 @@ html:not(.js) .sec{display:none}
 
 <style>
 .nitsec{padding-block:0 44px}
-.nitsec dl{background:var(--card);border-radius:12px;padding:6px 18px;margin:0}
+.nitsec dl{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 18px;margin:0}
 .nitsec dt{font-weight:600;padding-top:12px;font-size:17px}
 .nitsec dd{margin:2px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--ink);font-size:15px;max-width:75ch}
 .nitsec dd:last-child{border-bottom:0}
@@ -347,7 +348,6 @@ const start=d=>{
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
-  <script data-goatcounter="https://avmlp.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://avmlp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
